@@ -1,25 +1,3 @@
-Objetivo:
-
-Meu objetivo é criar um site seguro e interativo que facilite a comunicação e o compartilhamento de informações entre professores, alunos e pais, incluindo notas, eventos escolares e material didático. Isso ajudará a melhorar a organização e o acompanhamento do desempenho acadêmico.
-
-Ações:
-
-.Entrevistas e Questionários: Realizar entrevistas e distribuir questionários para professores, alunos e pais para identificar suas principais dificuldades e expectativas.
-.Observação: Observar o uso atual de ferramentas de comunicação e gerenciamento de informações nas instituições de ensino.
-Análise de Dados: Revisar feedbacks existentes e dados sobre problemas comuns de comunicação.
-
-Definição:
-
-Objetivo: Definir claramente o problema com base nas informações coletadas durante a fase de empatia.
-
-Problema Identificado: A comunicação entre professores, alunos e pais é fragmentada e ineficiente, resultando em falta de transparência sobre o progresso acadêmico, eventos escolares e necessidades de suporte.
-
-Ideação:
-
-Objetivo: Gerar ideias criativas e viáveis para resolver o problema identificado.
-
-
-Protótipo:
 
 Objetivo: Criar protótipos de baixa fidelidade para testar as ideias geradas.
 
