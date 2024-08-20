@@ -32,6 +32,9 @@ Esse processo ajudará a garantir que a solução atenda às reais necessidades 
 Brainstorming de Soluções:
 
 Portal Centralizado: Criar um portal online onde todas as informações relevantes possam ser acessadas em um só lugar, como notas, eventos, e comunicados.
+
 Aplicativo Móvel: Desenvolver um aplicativo móvel para facilitar a comunicação rápida e o acesso às informações de qualquer lugar.
+
 Notificações Automatizadas: Implementar um sistema de notificações automatizadas para manter pais e alunos informados sobre prazos e eventos importantes.
+
 Seções Personalizadas: Oferecer seções personalizadas para professores, alunos e pais, com acesso específico às informações pertinentes a cada grupo.
