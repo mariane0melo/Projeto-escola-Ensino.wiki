@@ -25,7 +25,7 @@ Objetivo: Criar protótipos de baixa fidelidade para testar as ideias geradas.
 
 Ações:
 
-Wireframes: Desenvolver wireframes e protótipos básicos do portal e aplicativo, destacando as principais funcionalidades.
+Wireframes: Desenvolver Wireframes e protótipos básicos do portal e aplicativo, destacando as principais funcionalidades.
 Fluxos de Navegação: Criar fluxos de navegação para entender como os usuários interagirão com o sistema.
 Mockups: Produzir mockups visuais do design do portal e do aplicativo.
 
