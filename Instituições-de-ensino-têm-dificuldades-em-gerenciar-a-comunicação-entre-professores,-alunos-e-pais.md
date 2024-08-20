@@ -11,6 +11,7 @@ Análise de Dados: Revisar feedbacks existentes e dados sobre problemas comuns d
 Definição:
 
 Objetivo: Definir claramente o problema com base nas informações coletadas durante a fase de empatia.
+
 Problema Identificado: A comunicação entre professores, alunos e pais é fragmentada e ineficiente, resultando em falta de transparência sobre o progresso acadêmico, eventos escolares e necessidades de suporte.
 
 Ideação:
