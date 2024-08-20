@@ -10,6 +10,7 @@ Alunos: Alguns alunos relatam que perdem informações importantes, como prazos 
 Pais: Muitos pais afirmam que não recebem informações escolares de maneira clara e oportuna, o que dificulta o acompanhamento do progresso acadêmico de seus filhos. Eles também mencionam a falta de um canal de comunicação direta e eficiente com os professores.
 
 
+
 Análise de Benchmarking:
 
 Estudou-se como outras instituições de ensino e plataformas educacionais enfrentam esses desafios. Observou-se que as soluções mais eficazes envolvem plataformas centralizadas, onde todas as partes interessadas podem acessar informações relevantes de forma organizada e em tempo real.
